@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="https://github.com/NithinSangsi/MaterialUI_React_Library/blob/932f00adab8d27ece263e480e4bd90f47c8efb66/MUI_logo.png" alt="MUI Logo" width="250" height="250"/>
+</p>
+
+<h1 align="center">
+   What is MaterialUI
+</h1>
+
 # 🔐 JWT Authentication API (Node.js + Express)
 
 A JSON Web Token (JWT) is an open, industry-standard (RFC 7519) compact method for securely transmitting information between parties as a JSON object. It is primarily used for stateless authentication and authorization in web applications and APIs, allowing servers to verify user identity without maintaining session state.
