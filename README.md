@@ -1,5 +1,15 @@
 # 🔐 JWT Authentication API (Node.js + Express)
 
+A JSON Web Token (JWT) is an open, industry-standard (RFC 7519) compact method for securely transmitting information between parties as a JSON object. It is primarily used for stateless authentication and authorization in web applications and APIs, allowing servers to verify user identity without maintaining session state.
+JWTs are self-contained, compact, and URL-safe, making them ideal for HTTP headers or HTML environments.
+
+They consist of three base64url-encoded parts separated by periods (.):
+Header: Specifies the token type (JWT) and the signing algorithm (e.g., HMAC SHA256 or RSA).
+
+Payload: Contains the "claims," which are statements about an entity (typically user data) and additional metadata like expiration time.
+
+Signature: A cryptographic signature created by signing the encoded header and payload with a secret or public/private key pair, ensuring data integrity.
+
 ## 📌 Project Overview
 
 This project demonstrates **JWT (JSON Web Token) based authentication and role-based authorization** using **Node.js and Express.js**.
