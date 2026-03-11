@@ -1,22 +1,26 @@
 <p align="center">
-  <img src="https://github.com/NithinSangsi/MaterialUI_React_Library/blob/932f00adab8d27ece263e480e4bd90f47c8efb66/MUI_logo.png" alt="MUI Logo" width="250" height="250"/>
+  <img src="https://github.com/NithinSangsi/JSON_WEB_TOKEN_FOR_AUTHORIZATION/blob/eef3cf390e8d72ba4c259e641481b18866b37382/image.png" alt="MUI Logo" width="250" height="250"/>
 </p>
 
 <h1 align="center">
-   What is MaterialUI
+   What is JWT (JSON WEB TOKEN)
 </h1>
 
 # 🔐 JWT Authentication API (Node.js + Express)
 
-A JSON Web Token (JWT) is an open, industry-standard (RFC 7519) compact method for securely transmitting information between parties as a JSON object. It is primarily used for stateless authentication and authorization in web applications and APIs, allowing servers to verify user identity without maintaining session state.
-JWTs are self-contained, compact, and URL-safe, making them ideal for HTTP headers or HTML environments.
+**A JSON Web Token (JWT) is an open, industry-standard (RFC 7519) compact method for securely transmitting information between parties as a JSON object. 
+It is primarily used for stateless authentication and authorization in web applications and APIs, allowing servers to verify user identity without maintaining session state.
+JWTs are self-contained, compact, and URL-safe, making them ideal for HTTP headers or HTML environments.**
 
-They consist of three base64url-encoded parts separated by periods (.):
-Header: Specifies the token type (JWT) and the signing algorithm (e.g., HMAC SHA256 or RSA).
+**They consist of three base64url-encoded parts separated by periods ( . ):**
 
-Payload: Contains the "claims," which are statements about an entity (typically user data) and additional metadata like expiration time.
+**Header.Payload.Signature**
 
-Signature: A cryptographic signature created by signing the encoded header and payload with a secret or public/private key pair, ensuring data integrity.
+- **Header:** Specifies the token type (JWT) and the signing algorithm (e.g., HMAC SHA256 or RSA).
+
+- **Payload:** Contains the "claims," which are statements about an entity (typically user data) and           additional metadata like expiration time.
+
+- **Signature:** A cryptographic signature created by signing the encoded header and payload with a secret     or public/private key pair, ensuring data integrity.
 
 ## 📌 Project Overview
 
@@ -79,7 +83,7 @@ npm init -y
 ## 3️⃣ Install Required Dependencies
 
 ```
-npm install express body-parser jsonwebtoken cors dotenv
+npm install express body-parser jsonwebtoken cors dotenv nodemon
 ```
 
 ---
@@ -102,7 +106,7 @@ The **JWT_SECRET** is used to sign and verify authentication tokens.
 Start the server using:
 
 ```
-node index.js
+nodemon index.js
 ```
 
 Server will run on:
@@ -249,12 +253,6 @@ This project demonstrates:
 * Express middleware
 * Environment variables using dotenv
 * API testing using Thunder Client
-
----
-
-# 👨‍💻 Author
-
-**Nithin Sangsi**
 
 ---
 
